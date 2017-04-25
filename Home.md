@@ -4,4 +4,4 @@ USAR 5v do arduino para o sd e ground direto sem passar por outra parta da proto
 
 
 
-releaseTCP se der error usar wifi.restart()
+ se der error no releaseTCP ou no createTCP usar wifi.restart()
